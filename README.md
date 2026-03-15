@@ -1,8 +1,8 @@
  #  esempi per sql injection
 
 `sqlinjection.sql` crea un database di nome sqlinjection con una decina di dati;
-
-`sito\esempio.php` questo esempio soffre di vulnerabilità, sembrerebbe restituire solo i nomi utenti per la citta inserita, ma inserendo: 
+`sito/` : una app vulnerabile
+`esempio/esempio.php` questo esempio soffre di vulnerabilità, sembrerebbe restituire solo i nomi utenti per la citta inserita, ma inserendo: 
 
 
 ### esempio 1: vedi tutti i campi
